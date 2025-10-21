@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir</title>
+</head>
+<body>
+    <h2 align="center">FORMULIR BIODATA DIRI</h2>
+    <table border="1" align="center" width="600">
+        <tr>
+            <td colspan="2">
+                <hr>
+                <b>Isilah Biodata ini</b>
+                <hr>
+            </td>
+        </tr>
+        <tr>
+            <td>Nama Lengkap</td>
+            <td><input type="text" size="40" name="nama" required placeholder="ketik sekarang"></td>
+        </tr>
+        <tr>
+            <td>Tempat Tanggal Lahir</td>
+            <td><input type="text" size="20" name="tmptlahir"> - <input type="date" size="20" name="tgllahir"></td>
+        </tr>
+        <tr>
+            <td>Jenis Kelamin</td>
+            <td>
+                <label><input type="radio" name="kelamin" value="pria">Pria</label>
+                <label><input type="radio" name="kelamin" value="wanita">Wanita</label>
+            </td>
+        </tr>
+        <tr>
+            <td>Agama</td>
+            <td>
+                <select name="agama">
+                    <option value="islam">Islam</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">Alamat Rumah</td>
+            <td>
+                <textarea name="alamat" cols="35" rows="4"></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td>No. Telp</td>
+            <td>
+                <input type="text" name="nomor telp" required value="+62">
+            </td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td>
+                <input type="mail" name="email" size="30" placeholder="contoh@gmail.com">
+            </td>
+        </tr>
+        <tr>
+            <td>URL</td>
+            <td>
+                <input type="url" name="url" size="40" placeholder="https://">
+            </td>
+        </tr>
+        <tr>
+            <td>Warna Kesukaan</td>
+            <td>
+                <input type="color" name="warna">
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">Hobby</td>
+            <td>
+                <label><input type="checkbox" name="ngoding">Ngoding</label>
+                <label><input type="checkbox" name="nonton film">Nonton Film</label>
+                <label><input type="checkbox" name="membaca">Membaca</label>
+                <label><input type="checkbox" name="main bola">Main Bola</label>
+                <label><input type="checkbox" name="ngonten">Ngonten</label>
+                <label><input type="checkbox" name="lainnya">Lainnya</label>
+            </td>
+        </tr>
+        <tr>
+            <td>Upload Foto</td>
+            <td>
+                <input type="file" name="foto" accept=".jpg,.jpeg,.png">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <hr>
+                <b>Isilah Username dan Password</b>
+                <hr>
+            </td>
+        </tr>
+        <tr>
+            <td>Username Baru</td>
+            <td>
+                <input type="text" name="username" required>
+            </td>
+        </tr>
+        <tr>
+            <td>Password Baru</td>
+            <td>
+                <input type="password" name="password" required>
+            </td>
+        </tr>
+        <tr>
+            <td>Konfirmasi Password</td>
+            <td>
+                <input type="password" name="konfirmasi_pw">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" align="right">
+                
+                <input type="submit" value="simpan"> <input type="reset" value="hapus">
+                
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
